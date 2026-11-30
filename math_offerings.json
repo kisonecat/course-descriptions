@@ -3,7 +3,7 @@
     "1050": {
       "catalog_number": "1050",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -275,10 +275,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 20,
           "season": "Spring",
           "sections": 3,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 6,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -367,7 +381,7 @@
     "1075": {
       "catalog_number": "1075",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -660,10 +674,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 109,
           "season": "Spring",
           "sections": 3,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 3,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -689,7 +717,7 @@
     "1116": {
       "catalog_number": "1116",
       "first_offered": "Spring 2013",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -968,10 +996,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 63,
           "season": "Spring",
           "sections": 6,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 4,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -979,7 +1021,7 @@
     "1118": {
       "catalog_number": "1118",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -1193,10 +1235,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 22,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -1204,7 +1253,7 @@
     "1120": {
       "catalog_number": "1120",
       "first_offered": "Autumn 2019",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -1267,6 +1316,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -1331,7 +1387,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 18,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -1360,7 +1416,7 @@
     "1125": {
       "catalog_number": "1125",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -1574,10 +1630,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 20,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 3,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -1585,7 +1648,7 @@
     "1126": {
       "catalog_number": "1126",
       "first_offered": "Spring 2013",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -1814,10 +1877,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 99,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -1825,7 +1895,7 @@
     "1130": {
       "catalog_number": "1130",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -2039,10 +2109,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 69,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -2050,7 +2127,7 @@
     "1131": {
       "catalog_number": "1131",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -2264,10 +2341,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 575,
           "season": "Spring",
           "sections": 4,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 5,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -2290,30 +2374,10 @@
         }
       ]
     },
-    "1136": {
-      "catalog_number": "1136",
-      "first_offered": "Autumn 2027",
-      "last_offered": "Autumn 2027",
-      "seasons_all": [
-        "Autumn"
-      ],
-      "seasons_recent": [
-        "Autumn"
-      ],
-      "terms": [
-        {
-          "enrolled": 0,
-          "season": "Autumn",
-          "sections": 1,
-          "term": "1278",
-          "year": 2027
-        }
-      ]
-    },
     "1138": {
       "catalog_number": "1138",
       "first_offered": "Autumn 2018",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -2383,13 +2447,20 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "1140": {
       "catalog_number": "1140",
       "first_offered": "Autumn 2017",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -2466,6 +2537,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -2544,7 +2622,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 69,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -2573,7 +2651,7 @@
     "1148": {
       "catalog_number": "1148",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -2880,17 +2958,31 @@
           "year": 2026
         },
         {
-          "enrolled": 997,
+          "enrolled": 996,
           "season": "Autumn",
           "sections": 7,
           "term": "1268",
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 275,
           "season": "Spring",
           "sections": 3,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 7,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -2898,7 +2990,7 @@
     "1149": {
       "catalog_number": "1149",
       "first_offered": "Spring 2013",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -3198,10 +3290,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 305,
           "season": "Spring",
           "sections": 3,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -3209,7 +3315,7 @@
     "1150": {
       "catalog_number": "1150",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -3416,17 +3522,24 @@
           "year": 2026
         },
         {
-          "enrolled": 329,
+          "enrolled": 328,
           "season": "Autumn",
           "sections": 2,
           "term": "1268",
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 47,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -3434,7 +3547,7 @@
     "1151": {
       "catalog_number": "1151",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -3748,10 +3861,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 495,
           "season": "Spring",
           "sections": 7,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 12,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -3759,7 +3886,7 @@
     "1152": {
       "catalog_number": "1152",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -4052,10 +4179,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 228,
           "season": "Spring",
           "sections": 5,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 4,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -4063,7 +4204,7 @@
     "1156": {
       "catalog_number": "1156",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -4175,6 +4316,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -4407,7 +4555,7 @@
     "1165": {
       "catalog_number": "1165",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -4519,6 +4667,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -4632,7 +4787,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 13,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -4643,7 +4798,7 @@
     "1172": {
       "catalog_number": "1172",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -4936,10 +5091,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 745,
           "season": "Spring",
           "sections": 6,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 4,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -4947,7 +5116,7 @@
     "1181H": {
       "catalog_number": "1181H",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -5059,13 +5228,20 @@
           "sections": 3,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 3,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "1187H": {
       "catalog_number": "1187H",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -5177,13 +5353,20 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "1193": {
       "catalog_number": "1193",
       "first_offered": "Autumn 2021",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -5264,17 +5447,24 @@
           "year": 2026
         },
         {
-          "enrolled": 95,
+          "enrolled": 94,
           "season": "Autumn",
           "sections": 3,
           "term": "1268",
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 1,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 3,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -5330,7 +5520,7 @@
     "1295": {
       "catalog_number": "1295",
       "first_offered": "Spring 2013",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -5537,10 +5727,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 57,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -5661,7 +5858,7 @@
     "2153": {
       "catalog_number": "2153",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -5968,10 +6165,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 255,
           "season": "Spring",
           "sections": 5,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 5,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -6248,7 +6459,7 @@
     "2167": {
       "catalog_number": "2167",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -6360,6 +6571,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -6473,7 +6691,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 9,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -6484,7 +6702,7 @@
     "2173": {
       "catalog_number": "2173",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -6691,17 +6909,24 @@
           "year": 2026
         },
         {
-          "enrolled": 522,
+          "enrolled": 521,
           "season": "Autumn",
           "sections": 5,
           "term": "1268",
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 630,
           "season": "Spring",
           "sections": 3,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 5,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -6709,7 +6934,7 @@
     "2174": {
       "catalog_number": "2174",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -6923,10 +7148,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 398,
           "season": "Spring",
           "sections": 7,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 7,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -6934,7 +7166,7 @@
     "2177": {
       "catalog_number": "2177",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -7148,10 +7380,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 61,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -7266,7 +7505,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 15,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -7334,7 +7573,7 @@
     "2255": {
       "catalog_number": "2255",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -7584,10 +7823,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 146,
           "season": "Spring",
           "sections": 3,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 3,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -7702,7 +7948,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 97,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -7713,7 +7959,7 @@
     "2415": {
       "catalog_number": "2415",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -7949,10 +8195,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 390,
           "season": "Spring",
           "sections": 6,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 5,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -7960,7 +8213,7 @@
     "2568": {
       "catalog_number": "2568",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -8274,10 +8527,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 649,
           "season": "Spring",
           "sections": 16,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 5,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 15,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -8285,7 +8552,7 @@
     "2568H": {
       "catalog_number": "2568H",
       "first_offered": "Autumn 2018",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -8355,6 +8622,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -8386,7 +8660,7 @@
     "3345": {
       "catalog_number": "3345",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -8600,10 +8874,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 327,
           "season": "Spring",
           "sections": 17,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 16,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -8676,7 +8957,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 15,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -8794,7 +9075,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 16,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -8844,7 +9125,7 @@
     "3588": {
       "catalog_number": "3588",
       "first_offered": "Spring 2013",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -8995,10 +9276,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 30,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -9006,7 +9294,7 @@
     "3589": {
       "catalog_number": "3589",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -9236,10 +9524,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 43,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -9247,7 +9542,7 @@
     "3607": {
       "catalog_number": "3607",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -9526,10 +9821,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 67,
           "season": "Spring",
           "sections": 3,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 3,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -9537,7 +9846,7 @@
     "3618": {
       "catalog_number": "3618",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -9844,10 +10153,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 75,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -9855,7 +10171,7 @@
     "4181H": {
       "catalog_number": "4181H",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -9967,6 +10283,13 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -10080,7 +10403,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 33,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -10291,7 +10614,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 36,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -10395,7 +10718,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 6,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -10406,7 +10729,7 @@
     "4480": {
       "catalog_number": "4480",
       "first_offered": "Autumn 2014",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -10512,6 +10835,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -10661,7 +10991,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 6,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -10672,7 +11002,7 @@
     "4507": {
       "catalog_number": "4507",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -10886,10 +11216,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 11,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -10897,7 +11234,7 @@
     "4512": {
       "catalog_number": "4512",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -11211,10 +11548,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 30,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -11222,7 +11573,7 @@
     "4530": {
       "catalog_number": "4530",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -11536,10 +11887,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 34,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -11669,7 +12034,7 @@
     "4547": {
       "catalog_number": "4547",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -11883,10 +12248,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 65,
           "season": "Spring",
           "sections": 3,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 3,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -11894,7 +12266,7 @@
     "4548": {
       "catalog_number": "4548",
       "first_offered": "Spring 2013",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -12101,10 +12473,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 31,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -12112,7 +12491,7 @@
     "4551": {
       "catalog_number": "4551",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -12326,10 +12705,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 21,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -12337,7 +12723,7 @@
     "4552": {
       "catalog_number": "4552",
       "first_offered": "Spring 2013",
-      "last_offered": "Spring 2027",
+      "last_offered": "Summer 2027",
       "seasons_all": [
         "Spring",
         "Summer"
@@ -12544,10 +12930,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 29,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
           "year": 2027
         }
       ]
@@ -12555,7 +12948,7 @@
     "4556": {
       "catalog_number": "4556",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -12667,13 +13060,20 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "4557": {
       "catalog_number": "4557",
       "first_offered": "Spring 2013",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -12873,10 +13273,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 30,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -12884,7 +13291,7 @@
     "4568": {
       "catalog_number": "4568",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -13198,10 +13605,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 3,
           "season": "Spring",
           "sections": 6,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 1,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 9,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -13281,7 +13702,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 5,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -13399,7 +13820,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 11,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -13517,7 +13938,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 24,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -13635,7 +14056,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 19,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -13646,7 +14067,7 @@
     "4580": {
       "catalog_number": "4580",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -13860,10 +14281,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 19,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -13871,7 +14299,7 @@
     "4581": {
       "catalog_number": "4581",
       "first_offered": "Spring 2013",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -14078,10 +14506,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 32,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -14349,7 +14784,7 @@
     "5051": {
       "catalog_number": "5051",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -14461,13 +14896,20 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "5101": {
       "catalog_number": "5101",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -14579,6 +15021,13 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -14692,7 +15141,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 9,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -14703,7 +15152,7 @@
     "5111": {
       "catalog_number": "5111",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -14815,6 +15264,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -15151,7 +15607,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 6,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -15162,14 +15618,15 @@
     "5194": {
       "catalog_number": "5194",
       "first_offered": "Spring 2017",
-      "last_offered": "Autumn 2024",
+      "last_offered": "Spring 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
         "Summer"
       ],
       "seasons_recent": [
-        "Autumn"
+        "Autumn",
+        "Spring"
       ],
       "terms": [
         {
@@ -15255,13 +15712,20 @@
           "sections": 2,
           "term": "1248",
           "year": 2024
+        },
+        {
+          "enrolled": 19,
+          "season": "Spring",
+          "sections": 4,
+          "term": "1272",
+          "year": 2027
         }
       ]
     },
     "5201": {
       "catalog_number": "5201",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -15373,6 +15837,13 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -15486,7 +15957,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 2,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -15618,7 +16089,7 @@
     "5401": {
       "catalog_number": "5401",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -15730,6 +16201,13 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -15947,7 +16425,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 5,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -16027,7 +16505,7 @@
     "5520H": {
       "catalog_number": "5520H",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -16139,6 +16617,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -16252,7 +16737,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 7,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -16263,7 +16748,7 @@
     "5529H": {
       "catalog_number": "5529H",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -16326,6 +16811,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -16390,7 +16882,7 @@
           "year": 2025
         },
         {
-          "enrolled": 0,
+          "enrolled": 9,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -16555,7 +17047,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 5,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -16566,7 +17058,7 @@
     "5590H": {
       "catalog_number": "5590H",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -16678,6 +17170,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -16791,7 +17290,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 5,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -16802,7 +17301,7 @@
     "5601": {
       "catalog_number": "5601",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -16914,6 +17413,13 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -17027,7 +17533,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 2,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -17038,7 +17544,7 @@
     "5603": {
       "catalog_number": "5603",
       "first_offered": "Autumn 2014",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -17136,13 +17642,20 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "5630": {
       "catalog_number": "5630",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -17270,6 +17783,13 @@
           "sections": 4,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 4,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -17383,7 +17903,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 22,
           "season": "Spring",
           "sections": 4,
           "term": "1272",
@@ -17394,7 +17914,7 @@
     "5632": {
       "catalog_number": "5632",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -17701,10 +18221,24 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 45,
           "season": "Spring",
           "sections": 4,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 2,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -17712,7 +18246,7 @@
     "5633": {
       "catalog_number": "5633",
       "first_offered": "Autumn 2013",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -17833,6 +18367,13 @@
           "sections": 4,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 4,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -17939,7 +18480,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 19,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -17950,7 +18491,7 @@
     "5635": {
       "catalog_number": "5635",
       "first_offered": "Autumn 2023",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -17985,6 +18526,13 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -18021,7 +18569,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 6,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -18032,7 +18580,7 @@
     "5637": {
       "catalog_number": "5637",
       "first_offered": "Spring 2023",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -18085,10 +18633,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 29,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -18112,7 +18667,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 7,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -18223,7 +18778,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 1,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -18308,7 +18863,7 @@
     "5702": {
       "catalog_number": "5702",
       "first_offered": "Spring 2013",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -18429,13 +18984,20 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "5756": {
       "catalog_number": "5756",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -18505,6 +19067,13 @@
           "sections": 2,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 2,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -18681,7 +19250,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 3,
           "season": "Spring",
           "sections": 2,
           "term": "1272",
@@ -18869,7 +19438,7 @@
     "6111": {
       "catalog_number": "6111",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -18981,6 +19550,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -19094,7 +19670,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 5,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -19142,7 +19718,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 3,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -19153,7 +19729,7 @@
     "6151": {
       "catalog_number": "6151",
       "first_offered": "Summer 2013",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Summer"
@@ -19203,6 +19779,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -19255,7 +19838,7 @@
     "6191": {
       "catalog_number": "6191",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring",
@@ -19574,13 +20157,27 @@
           "sections": 4,
           "term": "1272",
           "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Summer",
+          "sections": 9,
+          "term": "1274",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 4,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "6193": {
       "catalog_number": "6193",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -19794,10 +20391,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 5,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
@@ -19805,7 +20409,7 @@
     "6211": {
       "catalog_number": "6211",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -19917,6 +20521,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -20030,7 +20641,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 8,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -20041,7 +20652,7 @@
     "6221": {
       "catalog_number": "6221",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -20153,6 +20764,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -20252,7 +20870,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 3,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -20263,7 +20881,7 @@
     "6251": {
       "catalog_number": "6251",
       "first_offered": "Autumn 2013",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -20354,6 +20972,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -20439,7 +21064,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 4,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -20450,7 +21075,7 @@
     "6411": {
       "catalog_number": "6411",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -20562,6 +21187,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -20683,7 +21315,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 1,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -20694,7 +21326,7 @@
     "6501": {
       "catalog_number": "6501",
       "first_offered": "Autumn 2013",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -20799,6 +21431,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -20905,7 +21544,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 1,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -20916,7 +21555,7 @@
     "6601": {
       "catalog_number": "6601",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -21028,6 +21667,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -21141,7 +21787,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 1,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -21152,7 +21798,7 @@
     "6701": {
       "catalog_number": "6701",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -21264,6 +21910,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -21377,7 +22030,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 1,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -21388,7 +22041,7 @@
     "6801": {
       "catalog_number": "6801",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -21500,6 +22153,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -21613,7 +22273,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 2,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -21649,7 +22309,7 @@
     "7121.01": {
       "catalog_number": "7121.01",
       "first_offered": "Autumn 2016",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -21698,13 +22358,20 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "7121.02": {
       "catalog_number": "7121.02",
       "first_offered": "Autumn 2016",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -21753,6 +22420,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -21828,7 +22502,7 @@
           "year": 2025
         },
         {
-          "enrolled": 0,
+          "enrolled": 3,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -22203,7 +22877,7 @@
     "7161.01": {
       "catalog_number": "7161.01",
       "first_offered": "Autumn 2016",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -22252,13 +22926,20 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "7161.02": {
       "catalog_number": "7161.02",
       "first_offered": "Autumn 2016",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -22307,6 +22988,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -22382,7 +23070,7 @@
           "year": 2025
         },
         {
-          "enrolled": 0,
+          "enrolled": 6,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -22701,7 +23389,7 @@
     "7221.01": {
       "catalog_number": "7221.01",
       "first_offered": "Autumn 2016",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -22750,13 +23438,20 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "7221.02": {
       "catalog_number": "7221.02",
       "first_offered": "Autumn 2016",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -22805,6 +23500,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -22880,7 +23582,7 @@
           "year": 2025
         },
         {
-          "enrolled": 0,
+          "enrolled": 4,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -23140,7 +23842,7 @@
     "7452.01": {
       "catalog_number": "7452.01",
       "first_offered": "Autumn 2019",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -23190,13 +23892,20 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "7452.02": {
       "catalog_number": "7452.02",
       "first_offered": "Autumn 2019",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -23246,6 +23955,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -23307,7 +24023,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 1,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -23352,7 +24068,7 @@
     "7611": {
       "catalog_number": "7611",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -23415,6 +24131,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -23458,7 +24181,7 @@
           "year": 2025
         },
         {
-          "enrolled": 0,
+          "enrolled": 3,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -23957,7 +24680,7 @@
     "7811.01": {
       "catalog_number": "7811.01",
       "first_offered": "Autumn 2016",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -24006,13 +24729,20 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "7811.02": {
       "catalog_number": "7811.02",
       "first_offered": "Autumn 2016",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn"
       ],
@@ -24061,6 +24791,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -24090,7 +24827,7 @@
           "year": 2025
         },
         {
-          "enrolled": 0,
+          "enrolled": 7,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -24615,7 +25352,7 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 5,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
@@ -24687,7 +25424,7 @@
     "8210": {
       "catalog_number": "8210",
       "first_offered": "Spring 2014",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -24752,6 +25489,13 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
@@ -24854,7 +25598,7 @@
     "8420": {
       "catalog_number": "8420",
       "first_offered": "Spring 2013",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -24876,13 +25620,20 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "8500": {
       "catalog_number": "8500",
       "first_offered": "Autumn 2012",
-      "last_offered": "Autumn 2026",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -24939,13 +25690,20 @@
           "sections": 1,
           "term": "1268",
           "year": 2026
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
+          "year": 2027
         }
       ]
     },
     "8610": {
       "catalog_number": "8610",
       "first_offered": "Autumn 2012",
-      "last_offered": "Spring 2027",
+      "last_offered": "Autumn 2027",
       "seasons_all": [
         "Autumn",
         "Spring"
@@ -25040,10 +25798,17 @@
           "year": 2026
         },
         {
-          "enrolled": 0,
+          "enrolled": 4,
           "season": "Spring",
           "sections": 1,
           "term": "1272",
+          "year": 2027
+        },
+        {
+          "enrolled": 0,
+          "season": "Autumn",
+          "sections": 1,
+          "term": "1278",
           "year": 2027
         }
       ]
